@@ -25,7 +25,7 @@ on:
         required: true
         type: string
       decrypted_youtube_url:
-        description: "Direct URL of the decrypted YouTube IPA"
+        description: "https://filebin.net/las1b1fl5k4o40xi"
         default: ""
         required: true
         type: string
